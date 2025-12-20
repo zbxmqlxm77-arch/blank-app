@@ -1,1 +1,7 @@
 streamlit
+yfinance
+pandas
+matplotlib
+feedparser
+openpyxl
+pytz
